@@ -1,0 +1,6 @@
+{
+  "name": "Lorencia Crypts — 3D Dungeon Crawler",
+  "description": "A PS2-era 3D first-person medieval ARPG dungeon crawler inspired by classic 2002-2005 MMORPGs. Explore the moonlit Town, gear up at the Tavern and Blacksmith, and delve into the Boneyard Dungeon.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
